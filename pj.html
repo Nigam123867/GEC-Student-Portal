@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nigam Kuila | GEC CSE Student</title>
+
+    <link rel="stylesheet" href="pj.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo-area">
+        <div class="logo">GEC</div>
+
+        <div>
+            <h2>Gandhi Engineering College</h2>
+            <p>Bhubaneswar • Autonomous</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#academics">Academics</a>
+        <a href="#notice">Notices</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="login-btn" onclick="openLogin()">
+        Student Login
+    </button>
+
+</header>
+
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <span class="badge">CSE STUDENT PORTAL</span>
+
+        <h1>
+            Welcome to<br>
+            <span>Nigam's Portal</span>
+        </h1>
+
+        <p>
+            A modern student portal for Computer Science &
+            Engineering students of Gandhi Engineering College,
+            Bhubaneswar.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#profile" class="primary-btn">
+                View Profile
+            </a>
+
+            <a href="#dashboard" class="secondary-btn">
+                Dashboard
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-card">
+
+        <div class="student-icon">
+            👨‍💻
+        </div>
+
+        <h3>Nigam Kuila</h3>
+
+        <p>
+            Computer Science & Engineering
+        </p>
+
+        <div class="mini-info">
+
+            <div>
+                <strong>CSE</strong>
+                <span>Branch</span>
+            </div>
+
+            <div>
+                <strong>2029</strong>
+                <span>Graduation</span>
+            </div>
+
+            <div>
+                <strong>GEC</strong>
+                <span>College</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROFILE -->
+
+<section id="profile" class="profile-section">
+
+    <div class="profile-box">
+
+        <div class="profile-photo">
+
+            <!-- Future me photo.jpg add karna -->
+            <div class="photo-placeholder">👨‍🎓</div>
+
+        </div>
+
+
+        <div class="profile-details">
+
+            <span>STUDENT PROFILE</span>
+
+            <h2>Nigam Kuila</h2>
+
+            <p>
+                Computer Science & Engineering
+            </p>
+
+
+            <div class="profile-info">
+
+                <div>
+                    <small>College</small>
+                    <strong>
+                        Gandhi Engineering College
+                    </strong>
+                </div>
+
+                <div>
+                    <small>Location</small>
+                    <strong>
+                        Bhubaneswar, Odisha
+                    </strong>
+                </div>
+
+                <div>
+                    <small>Branch</small>
+                    <strong>
+                        Computer Science & Engineering
+                    </strong>
+                </div>
+
+                <div>
+                    <small>Graduation</small>
+                    <strong>2029</strong>
+                </div>
+
+                <div>
+                    <small>Mobile Number</small>
+                    <strong>8539901582</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="section">
+
+    <div class="section-heading">
+
+        <span>STUDENT DASHBOARD</span>
+
+        <h2>Everything in one place</h2>
+
+        <p>
+            Quick access to your academic information.
+        </p>
+
+    </div>
+
+
+    <div class="dashboard-grid">
+
+        <div class="dashboard-card">
+
+            <div class="card-icon">📊</div>
+
+            <h3>Attendance</h3>
+
+            <div class="progress">
+                <div class="progress-bar"></div>
+            </div>
+
+            <strong>82%</strong>
+
+            <p>Overall Attendance</p>
+
+        </div>
+
+
+        <div class="dashboard-card">
+
+            <div class="card-icon">📝</div>
+
+            <h3>Examination</h3>
+
+            <p>
+                View upcoming exams,
+                schedules and results.
+            </p>
+
+            <button onclick="showMessage('Examination section opened!')">
+                View Exams
+            </button>
+
+        </div>
+
+
+        <div class="dashboard-card">
+
+            <div class="card-icon">📚</div>
+
+            <h3>Study Materials</h3>
+
+            <p>
+                Access notes, PDFs and
+                learning resources.
+            </p>
+
+            <button onclick="showMessage('Study Materials opened!')">
+                Open Materials
+            </button>
+
+        </div>
+
+
+        <div class="dashboard-card">
+
+            <div class="card-icon">📅</div>
+
+            <h3>Timetable</h3>
+
+            <p>
+                Check your daily class schedule.
+            </p>
+
+            <button onclick="showTimetable()">
+                View Timetable
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ACADEMICS -->
+
+<section id="academics" class="section">
+
+    <div class="section-heading">
+
+        <span>ACADEMICS</span>
+
+        <h2>Computer Science Engineering</h2>
+
+        <p>
+            Core areas for your engineering journey.
+        </p>
+
+    </div>
+
+
+    <div class="subjects">
+
+        <div class="subject">
+            <span>01</span>
+            <h3>Programming</h3>
+            <p>C / C++ / Python / Java</p>
+        </div>
+
+        <div class="subject">
+            <span>02</span>
+            <h3>Database</h3>
+            <p>SQL & Database Management</p>
+        </div>
+
+        <div class="subject">
+            <span>03</span>
+            <h3>Web Development</h3>
+            <p>HTML, CSS & JavaScript</p>
+        </div>
+
+        <div class="subject">
+            <span>04</span>
+            <h3>Computer Networks</h3>
+            <p>Networking Fundamentals</p>
+        </div>
+
+        <div class="subject">
+            <span>05</span>
+            <h3>Operating Systems</h3>
+            <p>Processes, Memory & Files</p>
+        </div>
+
+        <div class="subject">
+            <span>06</span>
+            <h3>Data Structures</h3>
+            <p>Algorithms & Problem Solving</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NOTICE -->
+
+<section id="notice" class="notice-section">
+
+    <div class="notice-container">
+
+        <div class="notice-heading">
+
+            <span>COLLEGE UPDATES</span>
+
+            <h2>Latest Notices</h2>
+
+        </div>
+
+
+        <div class="notice">
+
+            <div class="date">
+                <strong>16</strong>
+                <small>AUG</small>
+            </div>
+
+            <div>
+                <h3>Academic Updates</h3>
+
+                <p>
+                    Check the official college portal
+                    for latest academic announcements.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="notice">
+
+            <div class="date">
+                <strong>01</strong>
+                <small>SEP</small>
+            </div>
+
+            <div>
+                <h3>Examination Preparation</h3>
+
+                <p>
+                    Students should regularly check
+                    examination notifications.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COLLEGE -->
+
+<section class="college-section">
+
+    <div class="college-content">
+
+        <span>ABOUT GEC</span>
+
+        <h2>
+            Gandhi Engineering College
+            <br>
+            <span>Bhubaneswar</span>
+        </h2>
+
+        <p>
+            Gandhi Engineering College, Bhubaneswar is an
+            engineering institution offering undergraduate
+            and postgraduate programmes including Computer
+            Science & Engineering.
+        </p>
+
+        <a
+            href="https://www.gec.edu.in/"
+            target="_blank"
+            class="primary-btn">
+
+            Visit Official Website
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+    <div class="section-heading">
+
+        <span>CONTACT</span>
+
+        <h2>Nigam Kuila</h2>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+
+            <span>👨‍🎓</span>
+
+            <h3>Student</h3>
+
+            <p>Nigam Kuila</p>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <span>📱</span>
+
+            <h3>Mobile</h3>
+
+            <p>8539901582</p>
+
+        </div>
+
+
+        <div class="contact-card">
+
+            <span>💻</span>
+
+            <h3>Department</h3>
+
+            <p>
+                Computer Science & Engineering
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div>
+        <h2>GEC CSE</h2>
+        <p>Student Portal</p>
+    </div>
+
+    <div>
+        <p>Nigam Kuila • CSE Student</p>
+        <p>Gandhi Engineering College, Bhubaneswar</p>
+        <p>© 2026 Student Portal</p>
+    </div>
+
+</footer>
+
+
+<!-- LOGIN POPUP -->
+
+<div id="loginModal" class="modal">
+
+    <div class="login-box">
+
+        <button class="close" onclick="closeLogin()">
+            ×
+        </button>
+
+        <div class="login-logo">
+            GEC
+        </div>
+
+        <h2>Student Login</h2>
+
+        <p>
+            Access your student dashboard
+        </p>
+
+        <input
+            type="text"
+            id="studentId"
+            placeholder="Student ID">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password">
+
+        <button
+            class="login-submit"
+            onclick="login()">
+
+            Login
+
+        </button>
+
+        <small>
+            Demo portal
+        </small>
+
+    </div>
+
+</div>
+
+
+<div id="message" class="message"></div>
+
+
+<script src="pj.js"></script>
+
+</body>
+</html>
